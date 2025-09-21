@@ -1,0 +1,23 @@
+.code__container {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    background: #1e1e1e;
+    color: #f8f8f2;
+    width: 25%;
+    padding: 1rem;
+    overflow-x: auto;
+    font-family: monospace;
+    font-size: 14px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 0;
+}
+
+
+.code__container img {
+    width: 20px;
+    height: 20px;
+    
+}
