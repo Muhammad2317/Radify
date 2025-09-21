@@ -1,12 +1,19 @@
-# React + Vite
+# 🎨 Radify
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Radify is a simple and modern **CSS border-radius playground**. 
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live Website**: [radify-seven.vercel.app](https://radify-seven.vercel.app)
 
-## Expanding the ESLint configuration
+<img width="322" height="172" alt="image" src="https://github.com/user-attachments/assets/cf9ed15b-ca36-4a40-bcdf-21ace4f1257c" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+- Adjust width and height of the box live  
+- Control all four corner radii individually  
+- Randomize
+- Copy the generated CSS with one click  
+- Minimal UI with live code preview
+
